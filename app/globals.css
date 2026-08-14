@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-eqnaa-teal: #387088;
+  --color-eqnaa-teal-dark: #2a5866;
+  --color-eqnaa-gold: #b89060;
+  --color-eqnaa-gold-dark: #9c7748;
+  --color-eqnaa-pale-teal: #c8d8d8;
+  --color-eqnaa-pale-sand: #e8dcc8;
+  --color-eqnaa-off-white: #f5f6f7;
+  --color-eqnaa-ink: #23383f;
+
+  --font-arabic: var(--font-ibm-plex-arabic);
+  --font-latin: var(--font-ibm-plex-latin);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-eqnaa-off-white);
+  color: var(--color-eqnaa-ink);
+}
+
+/* Scroll-reveal animation, driven by AnimatedSection via IntersectionObserver */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(1.25rem);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+[data-animate][data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-animate] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

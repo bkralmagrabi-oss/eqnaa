@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "siteTitle": "Eqnaa Legal Consultancy",
+    "siteDescription": "Eqnaa Legal Consultancy is a leading Saudi law firm providing legal representation, corporate, and consultancy services from Jeddah, Saudi Arabia."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "switchLanguage": "العربية",
+    "contactCta": "Get in Touch",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Eqnaa Legal Consultancy",
+      "subtitle": "We guide individuals and businesses through reliable legal solutions grounded in credibility, transparency, and integrity — locally, regionally, and internationally.",
+      "ctaPrimary": "Get in Touch",
+      "ctaSecondary": "Explore Our Services"
+    },
+    "intro": {
+      "title": "About Eqnaa",
+      "body": "Eqnaa Legal Consultancy is a professional limited-liability law firm founded by specialized lawyers with a strong track record of achievement. We believe that law is the discipline that brings together legal knowledge and human values, in service of a more stable, balanced society."
+    },
+    "servicesPreview": {
+      "title": "Our Legal Services",
+      "subtitle": "A comprehensive suite of specialized legal services for individuals, companies, and institutions.",
+      "cta": "View All Services"
+    },
+    "whyChoose": {
+      "title": "Why Choose Eqnaa",
+      "subtitle": "The values that shape everything we deliver for our clients"
+    },
+    "cta": {
+      "title": "Need Legal Advice?",
+      "subtitle": "Our specialized legal team is ready to help you find the right legal solution for your case.",
+      "button": "Request a Consultation"
+    },
+    "contactSnippet": {
+      "title": "Reach Us Directly",
+      "cta": "All Contact Details"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "A leading Saudi firm in law and legal consultancy",
+    "overview": {
+      "title": "Who We Are",
+      "body": "Eqnaa Legal Consultancy is a professional limited-liability firm that has earned a prominent position among the leading legal services and consultancy firms. It was founded by specialized lawyers with a rich record of dedication and achievement. Eqnaa is built on a clear-sighted vision: that law is the discipline through which legal knowledge and humanity work in harmony, for the stability, balance, and peace of individuals and society alike. From this foundation, Eqnaa built its firm pillars of credibility, transparency, and integrity, practicing its legal and societal role as principles drawn from its core values. As a result, Eqnaa has earned deep client trust and now operates across a wide range of fields locally, regionally, and internationally."
+    },
+    "vision": {
+      "title": "Vision",
+      "body": "To keep pace with the Kingdom's Vision 2030 and its national transformation across every sector, aligning with the latest developments to the highest standards of quality and professionalism — so that Eqnaa becomes every client's permanent destination for all the legal services and consultations the firm provides."
+    },
+    "mission": {
+      "title": "Mission",
+      "body": "We are committed to safeguarding our clients' rights and interests with full efficiency and transparency, always pursuing the most appropriate legal solutions."
+    },
+    "values": {
+      "title": "Our Values",
+      "subtitle": "The principles that guide our work and our relationships with clients",
+      "honesty": {
+        "title": "Honesty & Trustworthiness",
+        "body": "We deal with our clients on the principle of honesty and trustworthiness, in keeping with the Prophetic saying: \"The advisor is entrusted.\""
+      },
+      "commitment": {
+        "title": "Commitment & Responsibility",
+        "body": "We hold ourselves precisely to high standards, safeguarding our clients' interests within a motivating, positive environment built for continuous achievement."
+      },
+      "quality": {
+        "title": "Quality",
+        "body": "We are committed to achieving the highest levels of client satisfaction and loyalty."
+      },
+      "teamwork": {
+        "title": "Teamwork",
+        "body": "Eqnaa fosters a motivating, positive work environment driven by a shared spirit of teamwork and continuous achievement."
+      },
+      "care": {
+        "title": "Care",
+        "body": "We give fully and spare no effort in meeting our clients' needs."
+      }
+    },
+    "accreditations": {
+      "title": "Accreditations",
+      "subtitle": "Accredited by leading government authorities and official platforms in the Kingdom"
+    },
+    "partners": {
+      "title": "Success Partners",
+      "subtitle": "We're proud of the trust placed in us by a select group of companies and institutions"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive legal services delivered by a specialized team to the highest professional standards",
+    "representation": {
+      "name": "Legal Representation",
+      "description": "Representing clients before judicial and quasi-judicial bodies, committees, and public and private entities, through a specialized legal team working to the highest standards of competence."
+    },
+    "contracts": {
+      "name": "Contract Drafting",
+      "description": "Legal drafting of contracts of all kinds, along with preparing, reviewing, and auditing memoranda of understanding and agreements in line with legal norms and client interests."
+    },
+    "companyFormation": {
+      "name": "Company Formation",
+      "description": "Establishing and launching local and foreign companies in Saudi Arabia, issuing investment licenses and incorporation contracts, and providing legal commercial services across the Kingdom."
+    },
+    "disputeResolution": {
+      "name": "Dispute Resolution",
+      "description": "Resolving disputes through arbitration or mediation, handled professionally and transparently in line with best practice standards."
+    },
+    "consultations": {
+      "name": "Legal Consultations",
+      "description": "Legal consultancy services for companies, institutions, individuals, and banks, aimed at protecting our clients' interests and rights."
+    },
+    "notarization": {
+      "name": "Notarization",
+      "description": "Notarial documentation services, including authenticating legal transactions and notarizing contracts."
+    },
+    "learnMore": "Service Details"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you — our team is ready to answer your questions anytime",
+    "infoTitle": "Contact Details",
+    "phone": "Phone",
+    "secondaryPhone": "Additional Phone",
+    "email": "Email",
+    "address": "Address",
+    "addressValue": "Jeddah – Al Tahlia Street – Al Badr Tower Plaza",
+    "whatsapp": "WhatsApp",
+    "whatsappCta": "Message Us on WhatsApp",
+    "mapTitle": "Find Us on the Map",
+    "form": {
+      "title": "Send Us a Message",
+      "subtitle": "Fill out the form and we'll get back to you as soon as possible",
+      "name": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "example@email.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "05XXXXXXXX",
+      "subject": "Subject",
+      "subjectPlaceholder": "Subject of your message",
+      "message": "Message",
+      "messagePlaceholder": "Write the details of your inquiry here...",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "successNotice": "Your email application will open so you can send your message to the Eqnaa team.",
+      "errors": {
+        "nameRequired": "Name is required",
+        "nameMin": "Name is too short",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email address",
+        "phoneRequired": "Phone number is required",
+        "phoneInvalid": "Please enter a valid Saudi phone number",
+        "subjectRequired": "Subject is required",
+        "messageRequired": "Message is required",
+        "messageMin": "Please provide a few more details about your inquiry"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Legal Counsel Built on Expertise and Trust",
+    "quickLinks": "Quick Links",
+    "contactTitle": "Contact",
+    "rightsReserved": "All rights reserved",
+    "companyName": "Eqnaa Legal Consultancy"
+  },
+  "notFound": {
+    "title": "404",
+    "heading": "Page Not Found",
+    "body": "Sorry, the page you're looking for doesn't exist or has been moved.",
+    "cta": "Back to Home"
+  },
+  "common": {
+    "readMore": "Read More",
+    "ourServices": "Our Services",
+    "learnMore": "Learn More",
+    "allRightsReserved": "All rights reserved"
+  }
+}
