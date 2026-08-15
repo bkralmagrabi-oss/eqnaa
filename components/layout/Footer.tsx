@@ -25,9 +25,9 @@ export function Footer() {
           <Image
             src="/images/logo/eqnaa-logo-full.png"
             alt={locale === "ar" ? "شركة إقناع للمحاماة والاستشارات القانونية" : "Eqnaa Legal Consultancy"}
-            width={120}
-            height={90}
-            className="h-16 w-auto"
+            width={204}
+            height={327}
+            className="h-16 w-auto self-start"
           />
           <p className="text-sm text-eqnaa-ink/85">{t("footer.tagline")}</p>
           <SocialLinks />

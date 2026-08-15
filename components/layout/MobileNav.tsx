@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
+import { createPortal } from "react-dom";
 import { Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -15,6 +16,11 @@ const navItems = [
 
 export function MobileNav() {
   const [open, setOpen] = useState(false);
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
   const t = useTranslations("nav");
   const pathname = usePathname();
 
@@ -29,7 +35,7 @@ export function MobileNav() {
         <Menu className="size-6" />
       </button>
 
-      {open ? (
+      {mounted && open ? createPortal(
         <div className="fixed inset-0 z-50 flex">
           <div
             className="absolute inset-0 bg-eqnaa-ink/40"
@@ -67,7 +73,8 @@ export function MobileNav() {
 
             <LanguageSwitcher className="self-start" />
           </div>
-        </div>
+        </div>,
+        document.body
       ) : null}
     </div>
   );

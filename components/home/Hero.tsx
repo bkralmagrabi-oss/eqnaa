@@ -18,8 +18,8 @@ export function Hero() {
         <Image
           src="/images/logo/eqnaa-logo-full.png"
           alt={locale === "ar" ? "شركة إقناع للمحاماة والاستشارات القانونية" : "Eqnaa Legal Consultancy"}
-          width={280}
-          height={196}
+          width={204}
+          height={327}
           priority
           className="h-52 w-auto sm:h-64"
         />
